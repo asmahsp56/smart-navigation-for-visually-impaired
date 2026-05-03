@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- High contrast dark theme — WCAG AAA compliant for vision impairment -->
+    <color name="background_dark">#000000</color>
+    <color name="surface_dark">#1A1A1A</color>
+    <color name="surface_translucent">#B3000000</color>
+
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#E0E0E0</color>
+
+    <!-- Vivid, high-saturation accents that read clearly against pure black -->
+    <color name="accent_primary">#1E88E5</color>     <!-- Strong blue -->
+    <color name="accent_secondary">#43A047</color>   <!-- Strong green -->
+
+    <!-- Risk colors for bounding boxes (also used in code) -->
+    <color name="risk_close">#FF3C3C</color>
+    <color name="risk_medium">#FFC800</color>
+    <color name="risk_far">#3CDC5A</color>
+</resources>
